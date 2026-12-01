@@ -5,6 +5,7 @@
 ![Source](https://img.shields.io/badge/Source-Proprietary-64748b)
 
 **Live Website:** [vanimoftz.com.pg](https://vanimoftz.com.pg/)
+![Vanimo FTZ Homepage](screenshots/homepage.png)
 
 ## Overview
 
@@ -21,6 +22,38 @@ The platform serves as an international gateway for investors and stakeholders, 
 - Investment packages, financial projections, and development roadmaps
 - Investor relations, prospectus requests, and enquiry system
 - News, development updates, and organizational information
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/masterplan.png" width="100%" alt="Master Plan">
+      <b>Master Plan</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/gallery.png" width="100%" alt="Project Gallery">
+      <b>Project Gallery</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/investment.png" width="100%" alt="Investment">
+      <b>Investment</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/sectors.png" width="100%" alt="Sectors">
+      <b>Investment Sectors</b>
+    </td>
+  </tr>
+</table>
+
+### Mobile Experience
+
+<p align="center">
+  <img src="screenshots/mobile.png" width="260" alt="Mobile Homepage">
+</p>
+
 
 ## My Role
 
