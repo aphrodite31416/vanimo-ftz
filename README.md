@@ -60,7 +60,12 @@ The platform serves as an international gateway for investors and stakeholders, 
 
 **Core Web Developer**
 
-Contributed as one of the principal developers of the official website, working collaboratively on the development and implementation of its digital platform.
+Played a key role in developing the official website, with a focus on engineering quality, user experience, performance, and digital visibility.
+
+- **Web Development:** Delivered a robust, maintainable platform aligned with modern web standards and industry best practices.
+- **UI/UX:** Refined the visual interface and interaction design to ensure a polished, intuitive, and responsive experience.
+- **Performance:** Optimized page loading, rendering, and interactions for a smooth and efficient browsing experience.
+- **SEO & GEO:** Implemented Search Engine Optimization and Generative Engine Optimization strategies to strengthen discoverability across traditional search engines and AI-powered platforms.
 
 ## Source Code
 
